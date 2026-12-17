@@ -1,0 +1,17 @@
+{
+  "name": "HC Caixilharia",
+  "short_name": "HC Caixilharia",
+  "description": "Janelas e portas em PVC e alumínio em Alcobaça.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2B2C2E",
+  "icons": [
+    {
+      "src": "assets/icons/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

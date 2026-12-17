@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" width="1200" height="460" role="img" aria-labelledby="title3P desc3P">
+  <title id="title3P">Soluções de Vidro: Duplo, Baixo Emissivo e Controlo Solar</title>
+  <desc id="desc3P">Três esquemas independentes em português mostrando o vidro duplo isolante, o revestimento baixo emissivo e o revestimento de controlo solar.</desc>
+  <defs>
+    <style>
+      700;800&amp;family=Open+Sans:wght@400;600;700&amp;display=swap');
+      .font-display { font-family: 'Barlow Condensed', 'Arial Narrow', Arial, sans-serif; }
+      .font-body { font-family: 'Open Sans', Arial, sans-serif; }
+    </style>
+    <linearGradient id="cardBgBrand" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#F2F2F2" />
+    </linearGradient>
+    <linearGradient id="paneGradBrand" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D1D3D4" />
+      <stop offset="100%" stop-color="#939598" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="460" fill="#F2F2F2" />
+
+  <g transform="translate(24, 24)">
+    <rect width="368" height="412" rx="10" fill="url(#cardBgBrand)" stroke="#D1D3D4" />
+    <text x="184" y="40" class="font-display" font-size="22" font-weight="700" letter-spacing="0.03em" fill="#58595B" text-anchor="middle">1. VIDRO DUPLO</text>
+    <text x="184" y="60" class="font-body" font-size="12" fill="#939598" text-anchor="middle">Duas lâminas + câmara selada</text>
+
+    <rect x="136" y="96" width="14" height="175" rx="2" fill="url(#paneGradBrand)" stroke="#58595B" stroke-width="1.5" />
+    <rect x="150" y="96" width="52" height="175" fill="#FFFFFF" fill-opacity="0.7" />
+    <rect x="150" y="253" width="52" height="18" fill="#58595B" />
+    <rect x="202" y="96" width="14" height="175" rx="2" fill="url(#paneGradBrand)" stroke="#58595B" stroke-width="1.5" />
+
+    <path d="M 55,155 L 122,155" stroke="#58595B" stroke-width="4" stroke-linecap="round" />
+    <polygon points="131,155 119,149 119,161" fill="#58595B" />
+
+    <path d="M 230,210 L 305,210" stroke="#E43B28" stroke-width="4" stroke-linecap="round" />
+    <polygon points="314,210 302,204 302,216" fill="#E43B28" />
+
+    <text x="82" y="140" class="font-body" font-size="11" font-weight="700" fill="#58595B" text-anchor="middle">Exterior</text>
+    <text x="275" y="195" class="font-body" font-size="11" font-weight="700" fill="#E43B28" text-anchor="middle">Interior</text>
+    <text x="176" y="186" class="font-body" font-size="11" fill="#58595B" text-anchor="middle">Câmara</text>
+
+    <text x="184" y="316" class="font-body" font-size="13" fill="#58595B" text-anchor="middle">Reduz a passagem de calor e ajuda</text>
+    <text x="184" y="335" class="font-body" font-size="13" fill="#58595B" text-anchor="middle">a manter a temperatura mais estável</text>
+    <text x="184" y="354" class="font-body" font-size="13" fill="#58595B" text-anchor="middle">ao longo de todo o ano.</text>
+  </g>
+
+  <g transform="translate(416, 24)">
+    <rect width="368" height="412" rx="10" fill="url(#cardBgBrand)" stroke="#D1D3D4" />
+    <text x="184" y="40" class="font-display" font-size="22" font-weight="700" letter-spacing="0.03em" fill="#58595B" text-anchor="middle">2. BAIXO EMISSIVO (LOW-E)</text>
+    <text x="184" y="60" class="font-body" font-size="12" fill="#939598" text-anchor="middle">Revestimento térmico interno</text>
+
+    <rect x="136" y="96" width="14" height="175" rx="2" fill="url(#paneGradBrand)" stroke="#58595B" stroke-width="1.5" />
+    <rect x="150" y="96" width="52" height="175" fill="#FFFFFF" fill-opacity="0.7" />
+    <rect x="150" y="253" width="52" height="18" fill="#58595B" />
+    <rect x="202" y="96" width="14" height="175" rx="2" fill="url(#paneGradBrand)" stroke="#58595B" stroke-width="1.5" />
+    <line x1="201" y1="98" x2="201" y2="251" stroke="#E43B28" stroke-width="4" />
+
+    <path d="M 55,140 L 298,175" stroke="#939598" stroke-width="4" stroke-linecap="round" />
+    <polygon points="308,176 295,169 294,181" fill="#939598" />
+
+    <path d="M 305,232 L 214,218" stroke="#E43B28" stroke-width="4" stroke-linecap="round" />
+    <path d="M 216,218 L 285,248" stroke="#E43B28" stroke-width="4" stroke-linecap="round" />
+    <polygon points="295,252 284,241 279,252" fill="#E43B28" />
+
+    <text x="184" y="316" class="font-body" font-size="13" fill="#58595B" text-anchor="middle">Camada discreta que deixa passar a luz</text>
+    <text x="184" y="335" class="font-body" font-size="13" fill="#58595B" text-anchor="middle">natural e reflete o calor para o interior,</text>
+    <text x="184" y="354" class="font-body" font-size="13" fill="#58595B" text-anchor="middle">limitando perdas em épocas frias.</text>
+  </g>
+
+  <g transform="translate(808, 24)">
+    <rect width="368" height="412" rx="10" fill="url(#cardBgBrand)" stroke="#D1D3D4" />
+    <text x="184" y="40" class="font-display" font-size="22" font-weight="700" letter-spacing="0.03em" fill="#E43B28" text-anchor="middle">3. CONTROLO SOLAR</text>
+    <text x="184" y="60" class="font-body" font-size="12" fill="#939598" text-anchor="middle">Menos calor solar no exterior</text>
+
+    <rect x="136" y="96" width="14" height="175" rx="2" fill="url(#paneGradBrand)" stroke="#58595B" stroke-width="1.5" />
+    <line x1="150" y1="98" x2="150" y2="251" stroke="#E43B28" stroke-width="4" />
+    <rect x="150" y="96" width="52" height="175" fill="#FFFFFF" fill-opacity="0.7" />
+    <rect x="150" y="253" width="52" height="18" fill="#58595B" />
+    <rect x="202" y="96" width="14" height="175" rx="2" fill="url(#paneGradBrand)" stroke="#58595B" stroke-width="1.5" />
+
+    <path d="M 55,135 L 146,172" stroke="#E43B28" stroke-width="6" stroke-linecap="round" />
+    <path d="M 145,172 L 72,218" stroke="#939598" stroke-width="5" stroke-linecap="round" />
+    <polygon points="63,223 79,221 72,211" fill="#939598" />
+
+    <path d="M 152,173 L 302,195" stroke="#58595B" stroke-width="3.5" stroke-linecap="round" />
+    <polygon points="312,196 299,189 298,201" fill="#58595B" />
+
+    <text x="184" y="316" class="font-body" font-size="13" fill="#58595B" text-anchor="middle">Reflete parte da radiação solar antes de</text>
+    <text x="184" y="335" class="font-body" font-size="13" fill="#58595B" text-anchor="middle">entrar, reduzindo o sobreaquecimento</text>
+    <text x="184" y="354" class="font-body" font-size="13" fill="#58595B" text-anchor="middle">sem escurecer o espaço.</text>
+  </g>
+</svg>

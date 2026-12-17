@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-labelledby="tF1 dF1">
+  <title id="tF1">Ferragens : Abertura Suave</title>
+  <desc id="dF1">Esquema de folha de janela ou porta com dobradiças e seta de abertura suave.</desc>
+
+  <rect width="800" height="500" fill="#f1f5f9" />
+
+  <rect x="255" y="95" width="220" height="310" rx="4" fill="none" stroke="#475569" stroke-width="10" />
+  <polygon points="265,105 455,135 455,375 265,395" fill="#e0f2fe" fill-opacity="0.7" stroke="#0284c7" stroke-width="3" />
+
+  <rect x="250" y="135" width="14" height="32" rx="3" fill="#334155" />
+  <rect x="250" y="333" width="14" height="32" rx="3" fill="#334155" />
+
+  <path d="M 160,250 C 200,200 225,200 245,235" fill="none" stroke="#0284c7" stroke-width="6" stroke-linecap="round" />
+  <polygon points="252,247 235,237 249,227" fill="#0284c7" />
+  <text x="165" y="282" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#0284c7" text-anchor="middle">Abertura suave</text>
+</svg>

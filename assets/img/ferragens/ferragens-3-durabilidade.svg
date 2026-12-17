@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-labelledby="tF3 dF3">
+  <title id="tF3">Ferragens : Ajuste e Durabilidade</title>
+  <desc id="dF3">Esquema de folha ajustada ao aro indicando encaixe firme e uso diário duradouro.</desc>
+
+  <rect width="800" height="500" fill="#f1f5f9" />
+
+  <rect x="275" y="95" width="250" height="310" rx="4" fill="#ffffff" stroke="#475569" stroke-width="10" />
+  <rect x="292" y="112" width="216" height="276" fill="#e0f2fe" fill-opacity="0.65" stroke="#0284c7" stroke-width="2.5" />
+
+  
+  <path d="M 400,62 L 400,84" stroke="#0284c7" stroke-width="5" stroke-linecap="round" />
+  <polygon points="400,92 393,80 407,80" fill="#0284c7" />
+
+  <path d="M 400,438 L 400,416" stroke="#0284c7" stroke-width="5" stroke-linecap="round" />
+  <polygon points="400,408 393,420 407,420" fill="#0284c7" />
+
+  <text x="400" y="255" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#334155" text-anchor="middle">Encaixe firme</text>
+</svg>

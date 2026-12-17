@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Ambiente / segredos
+.env
+.env.*
+!.env.example
+
+# Python / caches
+__pycache__/
+*.py[cod]
+
+# Logs
+*.log

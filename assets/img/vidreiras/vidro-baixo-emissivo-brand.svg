@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-labelledby="tBE2 dBE2">
+  <title id="tBE2">Baixo Emissivo</title>
+  <desc id="dBE2">Esquema de vidro baixo emissivo com sol, luz e reflexão de calor interior.</desc>
+  <defs>
+    <style>
+      700;800&amp;family=Open+Sans:wght@400;600;700&amp;display=swap');
+      .font-display { font-family: 'Barlow Condensed', 'Arial Narrow', Arial, sans-serif; }
+      .font-body { font-family: 'Open Sans', Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <rect width="800" height="500" fill="#F2F2F2" />
+
+  <g transform="translate(165, 125)" stroke="#E43B28" stroke-width="4" fill="#FFFFFF">
+    <circle cx="0" cy="0" r="24" />
+    <line x1="0" y1="-38" x2="0" y2="-28" />
+    <line x1="0" y1="28" x2="0" y2="38" />
+    <line x1="-38" y1="0" x2="-28" y2="0" />
+    <line x1="28" y1="0" x2="38" y2="0" />
+    <line x1="-27" y1="-27" x2="-20" y2="-20" />
+    <line x1="20" y1="20" x2="27" y2="27" />
+    <line x1="27" y1="-27" x2="20" y2="-20" />
+    <line x1="-20" y1="20" x2="-27" y2="27" />
+  </g>
+  <text x="165" y="184" class="font-body" font-size="13" font-weight="700" fill="#58595B" text-anchor="middle">Luz</text>
+  <path d="M 205,155 L 615,215" stroke="#939598" stroke-width="7" stroke-linecap="round" />
+  <polygon points="630,217 611,206 609,225" fill="#939598" />
+
+  <rect x="332" y="100" width="22" height="300" rx="3" fill="#D1D3D4" stroke="#58595B" stroke-width="2.5" />
+  <rect x="354" y="100" width="82" height="300" fill="#FFFFFF" fill-opacity="0.85" />
+  <rect x="354" y="368" width="82" height="32" fill="#58595B" />
+  <rect x="436" y="100" width="22" height="300" rx="3" fill="#D1D3D4" stroke="#58595B" stroke-width="2.5" />
+  <line x1="435" y1="104" x2="435" y2="365" stroke="#E43B28" stroke-width="6" />
+
+  <path d="M 635,295 L 452,270" stroke="#E43B28" stroke-width="7" stroke-linecap="round" />
+  <path d="M 454,270 L 595,332" stroke="#E43B28" stroke-width="6" stroke-linecap="round" />
+  <polygon points="608,338 592,322 585,339" fill="#E43B28" />
+  <text x="615" y="368" class="font-body" font-size="13" font-weight="700" fill="#E43B28" text-anchor="middle">Calor</text>
+</svg>

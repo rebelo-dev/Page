@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-labelledby="tF2 dF2">
+  <title id="tF2">Ferragens : Fecho e Segurança</title>
+  <desc id="dF2">Esquema de folha fechada com múltiplos pontos de fecho ao longo do perfil.</desc>
+
+  <rect width="800" height="500" fill="#f1f5f9" />
+
+  <rect x="275" y="95" width="250" height="310" rx="4" fill="#ffffff" stroke="#475569" stroke-width="10" />
+  <rect x="292" y="112" width="216" height="276" fill="#e0f2fe" fill-opacity="0.65" stroke="#0284c7" stroke-width="2.5" />
+
+  
+  <circle cx="510" cy="165" r="9" fill="#dc2626" />
+  <circle cx="510" cy="250" r="9" fill="#dc2626" />
+  <circle cx="510" cy="335" r="9" fill="#dc2626" />
+
+  
+  <rect x="478" y="242" width="16" height="36" rx="3" fill="#334155" />
+
+  <path d="M 615,250 L 534,250" stroke="#dc2626" stroke-width="6" stroke-linecap="round" />
+  <polygon points="522,250 538,242 538,258" fill="#dc2626" />
+  <text x="615" y="226" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#dc2626" text-anchor="middle">Fecho seguro</text>
+</svg>
